@@ -10,6 +10,7 @@
   --color-sale: #a3221b;
 
   --font-sans: var(--font-jost);
+  --font-serif: var(--font-cormorant);
 }
 
 @layer base {
@@ -21,4 +22,60 @@
     background: var(--color-paper);
     color: var(--color-ink);
   }
+}
+
+/* First-visit loader (components/IntroReveal.tsx): the lace-mane lion draws its outline, fills,
+   the name rises, then the overlay fades out. ~2.4s, once per session, never with reduced motion. */
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  background: var(--color-ink);
+  color: var(--color-paper);
+  pointer-events: none;
+  animation: intro-out 0.5s ease 2s forwards;
+}
+.intro-lion {
+  width: 9rem;
+  height: 9rem;
+}
+.intro-lion path {
+  fill: currentColor;
+  fill-opacity: 0;
+  stroke: currentColor;
+  stroke-width: 0.7;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation:
+    intro-draw 1s cubic-bezier(0.65, 0, 0.35, 1) calc(var(--i) * 25ms) forwards,
+    intro-fill 0.45s ease 1.05s forwards;
+}
+.intro-name {
+  text-align: center;
+  opacity: 0;
+  transform: translateY(0.75rem);
+  animation: intro-rise 0.5s ease 1.2s forwards;
+}
+@keyframes intro-draw {
+  to { stroke-dashoffset: 0; }
+}
+@keyframes intro-fill {
+  to { fill-opacity: 1; stroke-width: 0; }
+}
+@keyframes intro-rise {
+  to { opacity: 1; transform: none; }
+}
+@keyframes intro-out {
+  to { opacity: 0; visibility: hidden; }
+}
+.no-intro .intro {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .intro { display: none; }
 }

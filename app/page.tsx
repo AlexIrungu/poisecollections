@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import heroImage from "@/assets/products/retro-mid-black-cement.jpg";
-import logo from "@/assets/logo-white.png";
+import heroImage from "@/assets/products/court-sneaker-taupe.jpg";
+import LaceMane from "@/components/LaceMane";
 import { ArrowIcon, ChatIcon, PhoneIcon, TruckIcon } from "@/components/icons";
 import ProductCard from "@/components/ProductCard";
 import { categories } from "@/lib/catalog";
@@ -31,7 +31,7 @@ export default function Home() {
       <section className="bg-ink text-white">
         <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 md:grid-cols-2 md:px-6 md:py-20">
           <div>
-            <Image src={logo} alt="" className="size-24 object-contain md:size-28" />
+            <LaceMane className="size-24 md:size-28" />
             <h1 className="mt-8 text-5xl leading-[1.05] font-medium tracking-tight md:text-7xl">Step out with poise.</h1>
             <p className="mt-6 max-w-md text-lg text-white/70">
               Sneakers, loafers and sandals picked for the way you move. Order online, pay with M-Pesa, and we deliver across Kenya.
@@ -46,7 +46,7 @@ export default function Home() {
             </div>
           </div>
           <div className="relative aspect-[4/5] overflow-hidden rounded-sm">
-            <Image src={heroImage} alt="Retro Mid sneakers in black and cement" placeholder="blur" preload fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" />
+            <Image src={heroImage} alt="Leather court sneaker in taupe" placeholder="blur" preload fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" />
           </div>
         </div>
       </section>

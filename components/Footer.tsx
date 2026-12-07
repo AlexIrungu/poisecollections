@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import logo from "@/assets/logo-white.png";
+import seal from "@/assets/brand/seal.svg";
 import { site, whatsappLink } from "@/lib/site";
 import { nav } from "./Header";
 
@@ -9,7 +9,7 @@ export default function Footer() {
     <footer className="bg-ink text-white/70">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 md:grid-cols-3 md:px-6">
         <div>
-          <Image src={logo} alt={`${site.name} logo`} className="size-20 object-contain" />
+          <Image src={seal} alt={`${site.name} seal`} className="size-28" />
           <p className="mt-4 max-w-xs text-sm">{site.tagline}</p>
         </div>
         <nav aria-label="Footer" className="flex flex-col gap-2 text-sm">

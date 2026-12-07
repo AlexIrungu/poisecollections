@@ -1,9 +1,8 @@
-import Image from "next/image";
 import Link from "next/link";
-import logo from "@/assets/logo-white.png";
 import { categories } from "@/lib/catalog";
 import { site } from "@/lib/site";
 import CartLink from "./CartLink";
+import LaceMane from "./LaceMane";
 
 export const nav = [
   { href: "/shop", label: "Shop all" },
@@ -14,9 +13,12 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-40 bg-ink text-white">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-6 px-4 py-2.5 md:px-6">
-        <Link href="/" className="flex items-center gap-3">
-          <Image src={logo} alt="" className="size-11 object-contain" preload />
-          <span className="text-lg font-medium tracking-wide">{site.name}</span>
+        <Link href="/" aria-label={site.name} className="flex items-center gap-2.5">
+          <LaceMane className="size-11" />
+          <span className="leading-none">
+            <span className="block font-serif text-[1.7rem] font-semibold">Poise</span>
+            <span className="mt-1 block border-t border-white/60 pt-1 text-[0.55rem] tracking-[0.5em]">COLLECTIONS</span>
+          </span>
         </Link>
         <nav aria-label="Main" className="hidden items-center gap-8 text-sm md:flex">
           {nav.map((item) => (

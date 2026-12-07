@@ -10,7 +10,6 @@ import heritageGrey from "@/assets/products/heritage-runner-grey.jpg";
 import loaferBlack from "@/assets/products/loafer-black.jpg";
 import loaferNavy from "@/assets/products/loafer-navy.jpg";
 import loaferOlive from "@/assets/products/loafer-olive.jpg";
-import midBlackCement from "@/assets/products/retro-mid-black-cement.jpg";
 import midBlackGrey from "@/assets/products/retro-mid-black-grey.jpg";
 import midDenim from "@/assets/products/retro-mid-denim.jpg";
 import midWhiteCement from "@/assets/products/retro-mid-white-cement.jpg";
@@ -42,10 +41,9 @@ export const products: Product[] = [
     name: "Retro Mid",
     category: "sneakers",
     price: 7000,
-    description: "Padded mid-top with a cracked-print overlay and a cushioned air sole. Five colourways.",
+    description: "Padded mid-top with a cracked-print overlay and a cushioned air sole. Four colourways.",
     sizes: menSizes,
     variants: [
-      { color: "Black / Cement", images: [midBlackCement] },
       { color: "White / Cement", images: [midWhiteCement] },
       { color: "White / Navy", images: [midWhiteNavy] },
       { color: "Black / Grey", images: [midBlackGrey] },
