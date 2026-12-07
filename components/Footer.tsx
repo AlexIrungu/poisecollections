@@ -22,7 +22,14 @@ export default function Footer() {
         </nav>
         <div className="flex flex-col gap-2 text-sm">
           <p className="mb-1 font-medium text-white">Talk to us</p>
-          <p>{site.location}</p>
+          <address className="not-italic">
+            {site.address.unit}, {site.address.building}
+            <br />
+            {site.address.street}, {site.address.city}
+          </address>
+          <a href={site.mapsUrl} target="_blank" rel="noopener noreferrer" className="hover:text-white">
+            Get directions
+          </a>
           <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="hover:text-white">
             WhatsApp
           </a>

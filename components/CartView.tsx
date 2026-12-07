@@ -8,7 +8,7 @@ import { formatPrice, site, whatsappLink } from "@/lib/site";
 import { ChatIcon, MinusIcon, PlusIcon } from "./icons";
 
 // TODO(client): confirm delivery options and fees. Until then the fee is agreed on WhatsApp.
-const deliveryOptions = ["Delivery within Nairobi", "Courier outside Nairobi", "Pick up from the shop"];
+const deliveryOptions = ["Delivery within Nairobi", "Courier outside Nairobi", "Pick up at the shop (Superior Arcade, shop 110)"];
 
 const field = "mt-1.5 w-full rounded-sm border border-ink/15 bg-white px-3.5 py-3 outline-none focus:border-ink";
 

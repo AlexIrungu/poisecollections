@@ -26,7 +26,8 @@ Next.js 16 · React 19 · TypeScript · Tailwind v4 (tokens in `app/globals.css`
 - Design: monochrome from the lion seal: `ink` #0e0e0e, `paper` #f6f5f2, `sand`, `muted`; `sale` red only for sale badges. Font: Jost (geometric, close to the logo lettering).
 - **Product names describe the style, never a third-party brand** (no "Jordan", "New Balance", "LV", "Tommy"). Several photos show those logos. Don't add "original"/"authentic" claims until the client confirms what he sells. Brand-name keywords for counterfeit goods breach Google's policies and invite trademark takedowns.
 - Contact (2026-12-07): phone + WhatsApp Business +254 717 787 755, email poisecollection254@gmail.com, in `lib/site.ts`.
-- Every `TODO(client)` is unconfirmed: prices, sizes (placeholder EU 40–45), location, delivery areas/fees, returns policy. Never replace one with a guessed value.
+- Shop (confirmed 2026-12-07): Shop 110, 1st floor, Superior Arcade, Kenneth Matiba Road, Nairobi CBD (`site.address`, map pin in `site.geo`, ShoeStore JSON-LD on the home page); his WhatsApp catalogue is https://wa.me/c/254717787755 (only viewable in the app).
+- Every `TODO(client)` is unconfirmed: prices, sizes (placeholder EU 40–45), pickup point, delivery areas/fees, returns policy. Never replace one with a guessed value.
 - No domain yet: `site.url` drives metadataBase, sitemap and canonicals.
 
 ## Working rules

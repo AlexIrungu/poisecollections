@@ -3,8 +3,12 @@
 export const site = {
   name: "Poise Collections",
   tagline: "Sneakers, loafers and sandals, delivered across Kenya.",
-  // TODO(client): shop location / pickup point and areas delivered to
+  // Confirmed by the client 2026-12-07. TODO(client): areas delivered to + opening hours
   location: "Nairobi, Kenya",
+  address: { unit: "Shop 110, 1st floor", building: "Superior Arcade", street: "Kenneth Matiba Road", city: "Nairobi" },
+  // From his Google Maps link (resolved 2026-12-07)
+  geo: { lat: -1.2828029, lng: 36.8268357 },
+  mapsUrl: "https://maps.app.goo.gl/LfnAS2aZuYc2oSVF8",
   // TODO: no domain yet. Drives metadataBase, canonicals, the sitemap and product structured data
   url: "http://localhost:3000",
   // Given by Alex 2026-12-07; the number is his WhatsApp Business account. wa.me needs international format without "+".

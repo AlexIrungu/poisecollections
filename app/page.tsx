@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import heroImage from "@/assets/products/court-sneaker-taupe.jpg";
 import LaceMane from "@/components/LaceMane";
+import StoreJsonLd from "@/components/StoreJsonLd";
 import { ArrowIcon, ChatIcon, PhoneIcon, TruckIcon } from "@/components/icons";
 import ProductCard from "@/components/ProductCard";
 import { categories } from "@/lib/catalog";
@@ -108,13 +109,18 @@ export default function Home() {
         ))}
       </section>
 
-      {/* Indexable copy for local search. TODO(client): rewrite with his real location and delivery details. */}
+      {/* Indexable copy for local search. TODO(client): delivery areas and fees. */}
       <section className="mx-auto max-w-3xl px-4 pb-20 text-center md:px-6">
         <h2 className="text-2xl font-medium">Buy shoes online in Kenya</h2>
         <p className="mt-4 text-muted">
-          {site.name} is a {site.location.split(",")[0]} shoe store for men&apos;s sneakers, leather loafers and sandals. Browse the
-          collection, pick your size and order in minutes. Pay with M-Pesa and get your pair delivered anywhere in Kenya.
+          {site.name} is a {site.address.city} shoe store for men&apos;s sneakers, leather loafers and sandals. Visit us at{" "}
+          {site.address.building} on {site.address.street} in Nairobi CBD ({site.address.unit.toLowerCase()}), or browse the collection,
+          pick your size and order in minutes. Pay with M-Pesa and get your pair delivered anywhere in Kenya.
         </p>
+        <a href={site.mapsUrl} target="_blank" rel="noopener noreferrer" className="mt-4 inline-block font-medium underline underline-offset-4">
+          Get directions to the shop
+        </a>
+        <StoreJsonLd />
       </section>
     </>
   );
