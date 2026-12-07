@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+/* Monochrome, taken from the client's black-and-white lion seal. No accent colour on purpose:
+   the product photos bring the colour. */
+@theme {
+  --color-paper: #f6f5f2;
+  --color-sand: #e8e6e1;
+  --color-ink: #0e0e0e;
+  --color-muted: #5f5e5a;
+  --color-sale: #a3221b;
+
+  --font-sans: var(--font-jost);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+  }
+}
