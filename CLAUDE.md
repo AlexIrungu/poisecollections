@@ -8,7 +8,7 @@ Online shoe store for **Poise Collections** (Kenya): men's sneakers, loafers and
 Next.js 16 · React 19 · TypeScript · Tailwind v4 (tokens in `app/globals.css` `@theme`, no `tailwind.config.js`) · App Router, no `src/`. Mirrors `~/Documents/projects/samson-interior-design/`; check `~/Documents/ideas/martin-munga/LESSONS.md` before fighting a Next 16 / Tailwind v4 issue.
 
 - **The whole store is static-exportable on purpose.** Cart = `localStorage` (`lib/cart.ts`, `useSyncExternalStore`); checkout builds an order message and opens WhatsApp. No server, no DB, no payments yet.
-- `GITHUB_PAGES=true` → `output: "export"` + `basePath: "/paulsneakers"` (TODO: match the repo name) + `noindex`. Every dynamic route needs `generateStaticParams` + `dynamicParams = false`.
+- `GITHUB_PAGES=true` → `output: "export"` + `basePath: "/poisecollections"` (repo `AlexIrungu/poisecollections`, demo: https://alexirungu.github.io/poisecollections/) + `noindex`. Every dynamic route needs `generateStaticParams` + `dynamicParams = false`.
 - Phase 2 (once he signs): M-Pesa STK push (Daraja), order emails, admin for stock. Needs a Node host. **Not Vercel Hobby** (non-commercial).
 
 ## Data
